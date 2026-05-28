@@ -254,5 +254,5 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 ## 📞 Support
 
 Pour toute question ou suggestion :
-- 📧 Email : essimbilouist@gmail.com
+- 📧 Email : essimbilouis@gmail.com
 ---
