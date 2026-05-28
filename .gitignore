@@ -1,0 +1,42 @@
+# Contient les mots de passe et accès à votre base PostgreSQL locale
+.env
+
+# --- DONNÉES ET ARCHIVES (LOURDS) ---
+# Ne jamais pousser les données brutes ou transformées (Kaggle CSV)
+data/
+*.csv
+*.xlsx
+*.zip
+*.tar.gz
+
+# --- ENVIRONNEMENT VIRTUEL PYTHON ---
+# Exclut les bibliothèques installées localement via pip
+venv/
+ENV/
+env/
+.venv/
+
+# --- CACHES ET COMPILATION PYTHON ---
+# Fichiers générés automatiquement à l'exécution des scripts et de Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+
+# --- CONFIGURATION DE L'IDE (OPTIONNEL) ---
+# Paramètres spécifiques à vos éditeurs de code (VS Code, PyCharm...)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- LOGS ET RAPPORTS ---
+# Fichiers de rapports d'erreurs ou de performance
+*.log
+htmlcov/
+.toast
+.dump
